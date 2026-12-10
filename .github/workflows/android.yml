@@ -20,6 +20,4 @@ jobs:
 
     - name: Build with Gradle
       run: gradle build
-      
       working-directory:calender-widget
-
