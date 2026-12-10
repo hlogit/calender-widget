@@ -20,4 +20,4 @@ jobs:
         cache: gradle
     - name: Build with Gradle
       run: gradle build
-      working-directory: calender-widget
+      working-directory: google-calender-widget
